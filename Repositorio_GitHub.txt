@@ -1,0 +1,21 @@
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+
+Evidencia:
+GA7-220501096-AA3-EV01
+
+Nombre:
+Codificación de módulos del software stand-alone, web y móvil
+
+Proyecto:
+MED-BAY
+
+Descripción:
+Módulo web de gestión de pacientes desarrollado con React.
+Permite registrar, consultar, actualizar y eliminar pacientes.
+Los datos se almacenan mediante localStorage.
+
+Framework utilizado:
+React
+
+Repositorio GitHub:
+https://github.com/heldeyperc-bit/MED-BAY-AA3-EV01.git

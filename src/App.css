@@ -1,0 +1,168 @@
+/* Contenedor principal de la aplicación */
+.app {
+  min-height: 100vh;
+  background-color: #f3f8fc;
+  font-family: Arial, sans-serif;
+}
+
+/* Encabezado principal de MED-BAY */
+.encabezado {
+  background-color: #1976d2;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: 38px;
+}
+
+.encabezado p {
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+/* Área principal del módulo */
+.contenido {
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contenido h2 {
+  margin-top: 0;
+  color: #1976d2;
+}
+/* Formulario de pacientes */
+.formulario-paciente {
+  margin-top: 25px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.campo label {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.campo input {
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.formulario-paciente button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.formulario-paciente button:hover {
+  background-color: #125ea8;
+}
+/* Lista de pacientes registrados */
+.lista-pacientes {
+  margin-top: 35px;
+}
+
+.lista-pacientes h3 {
+  color: #1976d2;
+  margin-bottom: 20px;
+}
+
+/* Tarjeta individual de paciente */
+.paciente {
+  background-color: #f8fbfe;
+  border: 1px solid #dbe7f1;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.paciente strong {
+  font-size: 18px;
+  color: #1976d2;
+}
+
+.paciente p {
+  margin: 6px 0;
+}
+
+/* Botón para eliminar un paciente */
+.boton-eliminar {
+  margin-top: 10px;
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.boton-eliminar:hover {
+  background-color: #a92020;
+}
+/* Contenedor de botones del formulario */
+.acciones-formulario {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Botón para cancelar una edición */
+.formulario-paciente .boton-cancelar {
+  background-color: #757575;
+}
+
+.formulario-paciente .boton-cancelar:hover {
+  background-color: #5c5c5c;
+}
+
+/* Contenedor de acciones de cada paciente */
+.acciones-paciente {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* Botón para editar información */
+.boton-editar {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.boton-editar:hover {
+  background-color: #125ea8;
+}
+
+/* Botón para eliminar información */
+.boton-eliminar {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.boton-eliminar:hover {
+  background-color: #a92020;
+}
